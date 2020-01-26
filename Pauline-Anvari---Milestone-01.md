@@ -26,7 +26,7 @@ This tutorial goes in detail about how to create a multi user experience using A
 
 After researching A-frame projects and tutorials, I then did some research on the Medieval Times in order to gain more insight into this time period. This research is very important, as it helps ensure our project's information is accurate when providing an educational experience.
 
-**Medieval Castle Layout: https://www.exploring-castles.com/castle_designs/medieval_castle_layout/ **
+**Medieval Castle Layout: https://www.exploring-castles.com/castle_designs/medieval_castle_layout/**
 This article breaks down a typical medieval times castle, explaining, in  detail, the various areas and rooms and what each was used for and we can use this information as a guide when creating our own castle for our project.
 
 **10 Facts About Medieval Castles: https://www.historyhit.com/facts-about-medieval-castles/**
