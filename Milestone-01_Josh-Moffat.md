@@ -1,0 +1,5 @@
+The first week of our term project was focusing on initial research and brainstorming. We have decided that we want to create a scavenger hunt experience from the medieval ages. The goal of our project will be to interactively teach the user about the lives of different social classes of medieval folk.
+
+After the foundation of our project scope, I did some research that was more specific to what I would be focusing on for the first leg of our project. I looked at some popular A-frame scenes to see what the boundaries were in terms of asset and texture quality. I then looked at some of the A-frame library effects that would help our environment look more like a medieval setting.
+
+Once I had an idea what the limitations of the A-frame environments were, I then did further research into the medieval times. Specifically; what their villages and castles looked like, what kind of artificial lighting they used, architectural design trends, and much more.
