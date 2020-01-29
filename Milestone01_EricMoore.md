@@ -6,4 +6,5 @@ The focus for our primary work and milestone for week one centered around resear
  scene was created with Unity I think several of its components and layout features can be made relevant to our projects 
  aesthetics. We do not plan on using realistic NPC models for our final product, we may incorporate low poly models that serve as place holders to simulate the feeling of other players being present. 
 
-### Resource 2:   
+### Resource 2: https://www.medievaltimes.com/teachers-students/materials/medieval-era/people.html
+ - This resource is a simple website dedicated to documenting the differences between commoners in medieval times. This information is useful to us because it highlights how people lived and how their day to day occupations influenced how they lives and the environment they interacted with. 
