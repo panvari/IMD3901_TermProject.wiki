@@ -10,7 +10,7 @@ The list of features provides a detailed list of all the elements, technical, de
 
 List of Features:
 
-(Note: this version of the list does not include props in order to shorten the length of the post)
+(Note: this version of the list does not include props in order to shorten the length of the post. The completed list with all props, as well as weighing system can be found here: https://docs.google.com/document/d/1CmB72-dKAHgtrFikgjULz6A3eoTk51ca6m7uBIK-VvQ/edit?usp=sharing)
 
 Technical Features
 * Supports multiplayer - One user can play on each platform (desktop and mobile) in order to play the game, and work together using teamwork in order to complete the game
