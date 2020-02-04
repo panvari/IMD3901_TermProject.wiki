@@ -1,8 +1,15 @@
+# Milestone 02
+
+## Pauline Anvari
+
 For the second week, our team’s focus was on project set up, that would provide us with a clear plan for our term project. My specific roles this week were to develop a list of features and a high level development plan. 
 
 The list of features provides a detailed list of all the elements, technical, design, and interactive, that will be incorporated into our game. Along with descriptions of each element that describes was it is and its purpose in the game.
 
 List of Features:
+
+(Note: this version of the list does not include props in order to shorten the length of the post)
+
 Technical Features
 * Supports multiplayer - One user can play on each platform (desktop and mobile) in order to play the game, and work together using teamwork in order to complete the game
 * Supports desktop and mobile devices - As a multiplayer game, two users can play, one on desktop, and one on mobile
@@ -25,82 +32,25 @@ Design Features
 * Inner Courtyard (x2) - Outdoor areas of the castle
 * Well - Located in the courtyard 
 * Kitchen - Demonstrates how food was prepared
-* Props located in the kitchen:
-* Various cooking pots
-* Plates
-* Utensils 
-* Chandler candle lights
-* Tables
-* Counters 
-* Fire stove
-* Shelves
 * Pantry  - Identifies the most popular foods during the medieval times
-* Props located in the pantry:
-* Chandler candle lights
-* Shelves
-* Table
-* Bread (rye/barley)
-* Milk
-* Cheese
-* Meat (beef, pork, lamb)
-* Vegetables (potatoes, carrots, cabbage)
-* Fruit (apples, pears, strawberries)
-* Guard - Demonstrates how the king’s guard lived
-* Props located in the guard:
-* Chandler candle lights
-* Shelves
-* Table
-* Swords
 * Weapons Room - Identifies the most popular weapons used during the medieval times
-* Props located in the weapons room:
-* Chandler candle lights
-* Shelves
-* Table
-* Swords
-* Spears
-* Maces
-* Longbow
 * Great Hall - Shows the main eating and gathering area in the castle
-* Props located in the weapons room:
-* Chandler candle lights
-* Long tables
-* Pillars
-* Paintings
-* Candles (on tables)
-* Plates
 * Throne Room - Provides a visual of the king’s throne
-* Props located in the throne room:
-* Chandler candle lights
-* Throne (Large and small)
-* Chairs
-* Tapestry
 * Servants Quarters - Demonstrates the living/sleeping area for the castle’s servants
-* Props located in the servants quarters:
-* Candles
-* Table
-* Small beds
-* Chests
 * Great Chambers - Demonstrates the living/sleeping for the king and family
-* Props located in the great chambers:
-* Chandler candle lights
-* Large bed
-* Desk
-* Candles
-* Table
-* Couch
 * Dungeon - Show the dungeon and punishment section in basement of castle
-* Props located in dungeon:
-* Candles
-* Stones
-* Chains
-* 2D Map - The 2D map serves as a navigational tool of the castle and environment, that the mobile user to help guide the desktop user to collectable objects
+* 2D Map - The 2D map serves as a navigational tool of the castle and environment, that the mobile user to help guide the desktop user to collectible objects
 
 Interaction Features
 * Move - Desktop player can use the wasd/arrow keys to move around the scene
 * Look around - Desktop player can click and hold the mouse to look around the scene by rotating the camera
 * Create objects - Desktop player can mouse click on buttons to spawn various objects
 * Delete objects - Desktop player can mouse click on certain objects to delete them
-* Collect objects - Desktop player can mouse click on collectable objects when they are in close proximity to it
+* Collect objects - Desktop player can mouse click on collectible objects when they are in close proximity to it
 * Pick up objects - Desktop player can mouse click on certain objects to pick them up and carry them as they move
 * Drop objects - Desktop player can mouse click on an object they are carrying to drop it at their current position
 * Select objects - Desktop player can mouse click on certain objects to have text information appear about the selected object
+
+Using the list of features, I then created a development plan in order to map out how long it will take to incorporate these features into the game.
+
+Development Plan: https://docs.google.com/spreadsheets/d/1lkpWj45gCZCvNgP8s5hc4nsUUwvJQpumtbvq6bg3ce4/edit?usp=sharing
