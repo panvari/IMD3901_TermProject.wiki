@@ -2,6 +2,8 @@
 
 ## Pauline Anvari
 
+### Total hours: 8
+
 For the second week, our team’s focus was on project set up, that would provide us with a clear plan for our term project. My specific roles this week were to develop a list of features and a high level development plan. 
 
 The list of features provides a detailed list of all the elements, technical, design, and interactive, that will be incorporated into our game. Along with descriptions of each element that describes was it is and its purpose in the game.
