@@ -30,9 +30,11 @@ These technologies can be found below:
 ### Pitch and Bio creation
 Along with the software list, I wrote our groups pitch for the project and wrote my individual bio for my parts to play in this project. 
 
-## Research
+### Research
 I performed a number off hours of extended research on our topic. We decided to center out theme around the 1200's in a castle landscape modeled after Camelot. We wanted to create an educational experience for users and decided to utilize an existing setting from history rather than an extravagant mythical palace.   
  
+### Plan Moving Forward
+This week I plan to create the experience flow and officially sett he architecture of our project. I will be doing this whilst consulting my group members to make sure the entire groups input is heard and taken into account. 
 
 
 
