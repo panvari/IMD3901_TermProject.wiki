@@ -6,8 +6,8 @@ For the third week, our team split our focus and focused more on our individual 
 
 In terms of project set up, I was responsible for updating our features list, as well as high level development plan, due to some changes that were made to our over all game concept. These changes involved changing the mobile concept from a map of the castle to mini games that the mobile must complete in order for the desktop player to collect an item. With this change, the features list and development plan needed to be updated to include this new concept.
 
-Updated Features List: https://docs.google.com/document/d/1CmB72-dKAHgtrFikgjULz6A3eoTk51ca6m7uBIK-VvQ/edit?usp=sharing
-Updated Development Plan: https://docs.google.com/document/d/1oRTFmZTV8JPES00pdH1ZPv8UK0J2gAafALXS7gCtGbk/edit?usp=sharing
+* Updated Features List: https://docs.google.com/document/d/1CmB72-dKAHgtrFikgjULz6A3eoTk51ca6m7uBIK-VvQ/edit?usp=sharing
+* Updated Development Plan: https://docs.google.com/document/d/1oRTFmZTV8JPES00pdH1ZPv8UK0J2gAafALXS7gCtGbk/edit?usp=sharing
 
 I also played a role in brainstorming ideas for possible mini games that included both users, desktop and mobile, in the games.
 
