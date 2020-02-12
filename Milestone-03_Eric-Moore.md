@@ -15,4 +15,7 @@ For this weeks work on our term project a number of things happened. We gained a
 - Julianna Clarke: Mobile Programmer, Designer
 - Josh Moffatt: 3-D Modeler, Designer
 
+## Architecture Design Model
+https://drive.google.com/open?id=1bHEJ4dzAkgNIhbQbLebNidHqP7Q9-k0w
+
 ### Hours spent: 10
