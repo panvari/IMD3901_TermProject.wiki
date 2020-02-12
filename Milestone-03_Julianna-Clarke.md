@@ -1,1 +1,2 @@
+# Total hours this week: 8
 This week I worked on developing the mobile experience by integrating the native smartphone sensors into the minigames. We researched minigames and planned out some potential interactions that we could use in our mobile experience.
