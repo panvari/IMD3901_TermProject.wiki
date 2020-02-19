@@ -1,1 +1,8 @@
-This week 
+Hours worked: 12
+
+This week, as our team prepared for our project presentations, I worked on setting up mobile device detection, so that the user could be directed to the appropriate page depending on the device that they use to access the game. I also worked to set up a homepage for Castle Quest, using HTML and CSS. The variations between the mobile and desktop versions can be seen in the below screenshots, where the desktop version and the mobile version of the homepage have different button texts.
+
+Desktop homepage: https://drive.google.com/open?id=15GghWHWOq6Jl8qk57XtxcuXEHCZw2Egw
+Mobile homepage: https://drive.google.com/open?id=1Y02Zt0MuPSOwfTpT8fbZgvzBuxqI0sWv
+
+When setting up the redirects for the mobile and desktop scenes, I faced an interesting challenge that will likely affect the rest of our project. Since our project is reliant on interior/exterior settings being loaded in a new page as the camera approaches certain locations (i.e. scene changes when the user approaches a door to the interior/exterior), we'd like to set trigger points where the user would automatically be redirected to the next scene. When setting up these redirects this week, I found that they weren't functioning properly and there was very little documentation on the error I was receiving. I don't anticipate this being a major setback for our group since it seems like the error is quite minor, but our group has discussed alternatives if we can't get the page redirection working.
