@@ -6,3 +6,6 @@ In terms of interactions, I will work on creating trigger points for the player 
 
 ## Physics System
 I have managed to make little progress on implementing a physics system as the library hasn't seemed to work yet. I hope to be able to work through this problem this week in time for the start of the creation of our large castle elements. 
+
+### Revise Existing Elements 
+As a sub-level of importance, I plan to implement small changes to the logic plan for the adventure game that we received from our peers during our presentation.
