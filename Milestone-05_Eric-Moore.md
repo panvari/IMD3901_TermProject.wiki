@@ -9,3 +9,6 @@ I have managed to make little progress on implementing a physics system as the l
 
 ### Revise Existing Elements 
 As a sub-level of importance, I plan to implement small changes to the logic plan for the adventure game that we received from our peers during our presentation.
+
+### Trello Link for weekly work:
+https://trello.com/b/Sm331FaW/ds3-group
