@@ -1,4 +1,4 @@
-# Weekly check In: 4
+# Weekly check In: 5
 
 ## Main objectives of the week:
 The main objective for me this week is to start building out the architecture of our castle. Since we have the layout plan complete we now need to start building out the castle itself and create some basic interactions.
