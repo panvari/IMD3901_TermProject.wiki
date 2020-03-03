@@ -58,7 +58,7 @@ For the six week my roles included finalizing the story line for our game, as we
 
 Next, I created several different models that will be used in our 3D environment.
 
-**List of Models Created This Week:**
+### **List of Models Created This Week:**
 * Arrow
 * Bow
 * Cauldron
