@@ -2,7 +2,8 @@
 
 Hours: 9
 
-###  With out initial castle outside models finished, We now look forward to developing the inner parts of our castle. Working on the next phases of our building process for the desktop is our main focus this week. I created more server logic and planned out how we will be using trigger points throughout our scenes to load new scenes/rooms of the castle environment. Web sockets will play a large role in how we manage content between mobile and desktop devices.
+###  With out initial castle outside models finished, We now look forward to developing the inner parts of our castle. 
+Working on the next phases of our building process for the desktop is our main focus this week. I created more server logic and planned out how we will be using trigger points throughout our scenes to load new scenes/rooms of the castle environment. Web sockets will play a large role in how we manage content between mobile and desktop devices.
 
 ## Goals/Challenges:
 * Evaluate physics system requirements and choose whether or not to implement it
