@@ -31,3 +31,5 @@ My next task was completing the remaining rooms that the desktop player will exp
 There were some challenges with completing the final rooms. Specifically, the pantry had many challenges due to the size of the models and how many were being used in the scene, which resulted in the page crashing. In order to solve this issue we remodeled the food props so that they were much more basic, and a smaller size.
 
 My last task involved working on the mobile pages, specifically, I set up all the different fact pages and there corresponding images. Additionally, I set up sockets so that the mobile page changes when the desktop player enters a new room.
+
+For the remainder of this week I will work on setting up the mobile scoring system, and then prepare for the final presentation.
